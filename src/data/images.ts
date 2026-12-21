@@ -60,7 +60,7 @@ export const images = {
     liver: "/images/anatomy/liver.png",
     pancreas: "/images/anatomy/pancreas.png",
     stomach: "/images/anatomy/stomach.png",
-    intestine: "/images/anatomy/intestine.webp",
+    intestine: "/images/anatomy/intestine.png",
     digestiveSystem: "/images/anatomy/stomach.png",
   },
 
