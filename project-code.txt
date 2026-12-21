@@ -1,0 +1,4582 @@
+﻿========== PROJECT FILE STRUCTURE ==========
+Folder PATH listing for volume New Volume
+Volume serial number is 462C-3CD5
+D:\DOCTOR\FRONTEND\SRC
++---animations
+|       anatomy.animation.ts
+|       gallery.animation.ts
+|       hero.animation.ts
+|       reveal.animation.ts
+|       timeline.animation.ts
+|       typography.animation.ts
+|       
++---app
+|   |   globals.css
+|   |   layout.tsx
+|   |   not-found.tsx
+|   |   page.tsx
+|   |   robots.ts
+|   |   sitemap.ts
+|   |   
+|   +---about
+|   |       page.tsx
+|   |       
+|   +---appointment
+|   |       page.tsx
+|   |       
+|   +---articles
+|   |   |   page.tsx
+|   |   |   
+|   |   \---[slug]
+|   |           page.tsx
+|   |           
+|   +---clinic
+|   |       page.tsx
+|   |       
+|   +---contact
+|   |       page.tsx
+|   |       
+|   +---disclaimer
+|   |       page.tsx
+|   |       
+|   +---faq
+|   |       page.tsx
+|   |       
+|   +---patient-journey
+|   |       page.tsx
+|   |       
+|   +---patient-resources
+|   |   |   page.tsx
+|   |   |   
+|   |   \---[slug]
+|   |           page.tsx
+|   |           
+|   +---privacy
+|   |       page.tsx
+|   |       
+|   +---research
+|   |   |   page.tsx
+|   |   |   
+|   |   \---[slug]
+|   |           page.tsx
+|   |           
+|   +---specialties
+|   |   |   page.tsx
+|   |   |   
+|   |   \---[slug]
+|   |           page.tsx
+|   |           
+|   +---terms
+|   |       page.tsx
+|   |       
+|   \---treatments
+|       |   page.tsx
+|       |   
+|       \---[slug]
+|               page.tsx
+|               
++---components
+|   +---appointment
+|   |       AppointmentForm.tsx
+|   |       AppointmentWidget.tsx
+|   |       ConsultationType.tsx
+|   |       DateSelector.tsx
+|   |       TimeSelector.tsx
+|   |       
+|   +---layout
+|   |       Footer.tsx
+|   |       MobileMenu.tsx
+|   |       Navbar.tsx
+|   |       NavigationLinks.tsx
+|   |       
+|   +---medical
+|   |       AnatomyIllustration.tsx
+|   |       ArticleCard.tsx
+|   |       QualificationCard.tsx
+|   |       ResearchCard.tsx
+|   |       ResourceCard.tsx
+|   |       SpecialtyCard.tsx
+|   |       TreatmentCard.tsx
+|   |       
+|   +---providers
+|   |       SmoothScrollProvider.tsx
+|   |       
+|   +---shared
+|   |       ClinicHours.tsx
+|   |       ContactDetails.tsx
+|   |       MedicalDisclaimer.tsx
+|   |       PageCTA.tsx
+|   |       Testimonials.tsx
+|   |       WhatsAppButton.tsx
+|   |       
+|   \---ui
+|           Accordion.tsx
+|           Breadcrumb.tsx
+|           Button.tsx
+|           Container.tsx
+|           ImageReveal.tsx
+|           Modal.tsx
+|           PageHero.tsx
+|           SectionHeading.tsx
+|           TextReveal.tsx
+|           VideoModal.tsx
+|           
++---config
+|       animation.config.ts
+|       site.config.ts
+|       
++---data
+|       appointments.ts
+|       articles.ts
+|       career.ts
+|       contact.ts
+|       doctor.ts
+|       facilities.ts
+|       faqs.ts
+|       images.ts
+|       memberships.ts
+|       navigation.ts
+|       patient-journey.ts
+|       patient-resources.ts
+|       qualifications.ts
+|       research.ts
+|       specialties.ts
+|       testimonials.ts
+|       treatments.ts
+|       
++---hooks
+|       useMediaQuery.ts
+|       useMounted.ts
+|       useReducedMotion.ts
+|       useScrollProgress.ts
+|       
++---lib
+|       appointment.ts
+|       gsap.ts
+|       seo.ts
+|       utils.ts
+|       validation.ts
+|       
++---sections
+|   +---about
+|   |       AboutHero.tsx
+|   |       AreasOfExpertise.tsx
+|   |       CareerTimeline.tsx
+|   |       DoctorBiography.tsx
+|   |       Memberships.tsx
+|   |       Qualifications.tsx
+|   |       TreatmentPhilosophy.tsx
+|   |       
+|   +---appointment
+|   |       AppointmentDetails.tsx
+|   |       AppointmentHero.tsx
+|   |       
+|   +---articles
+|   |       ArticleContent.tsx
+|   |       ArticlesGrid.tsx
+|   |       ArticlesHero.tsx
+|   |       
+|   +---clinic
+|   |       ClinicHero.tsx
+|   |       ClinicIntroduction.tsx
+|   |       ClinicTour.tsx
+|   |       FacilitiesGallery.tsx
+|   |       MedicalTechnology.tsx
+|   |       
+|   +---contact
+|   |       ClinicLocation.tsx
+|   |       ContactFAQ.tsx
+|   |       ContactForm.tsx
+|   |       ContactHero.tsx
+|   |       ContactInformation.tsx
+|   |       
+|   +---home
+|   |       AnatomyExplorer.tsx
+|   |       CarePhilosophy.tsx
+|   |       ClinicShowcase.tsx
+|   |       DoctorIntroduction.tsx
+|   |       FeaturedTreatments.tsx
+|   |       Hero.tsx
+|   |       HeroContent.tsx
+|   |       HeroCredentials.tsx
+|   |       HeroPortrait.tsx
+|   |       HomeCTA.tsx
+|   |       HomePage.tsx
+|   |       LatestArticles.tsx
+|   |       PatientJourney.tsx
+|   |       PatientTestimonials.tsx
+|   |       SpecialtiesStrip.tsx
+|   |       
+|   +---patient-journey
+|   |       DiagnosisAndPlanning.tsx
+|   |       FirstConsultation.tsx
+|   |       JourneyHero.tsx
+|   |       JourneyTimeline.tsx
+|   |       RecoveryAndFollowup.tsx
+|   |       TreatmentProcess.tsx
+|   |       
+|   +---patient-resources
+|   |       Downloads.tsx
+|   |       InsuranceInformation.tsx
+|   |       PreparationGuides.tsx
+|   |       ResourcesGrid.tsx
+|   |       ResourcesHero.tsx
+|   |       
+|   +---research
+|   |       Conferences.tsx
+|   |       Publications.tsx
+|   |       ResearchHero.tsx
+|   |       ResearchInterests.tsx
+|   |       
+|   +---specialties
+|   |       ConditionsTreated.tsx
+|   |       SpecialtiesGrid.tsx
+|   |       SpecialtiesHero.tsx
+|   |       SpecialtyFAQ.tsx
+|   |       SpecialtyOverview.tsx
+|   |       
+|   \---treatments
+|           ProcedureDetails.tsx
+|           RecoveryInformation.tsx
+|           TreatmentCategories.tsx
+|           TreatmentFAQ.tsx
+|           TreatmentJourney.tsx
+|           TreatmentOverview.tsx
+|           TreatmentsGrid.tsx
+|           TreatmentsHero.tsx
+|           
+\---types
+        appointment.ts
+        article.ts
+        doctor.ts
+        research.ts
+        resource.ts
+        specialty.ts
+        treatment.ts
+        
+
+Folder PATH listing for volume New Volume
+Volume serial number is 462C-3CD5
+D:\DOCTOR\FRONTEND\PUBLIC
+|   file.svg
+|   globe.svg
+|   next.svg
+|   vercel.svg
+|   window.svg
+|   
+\---images
+    \---home
+            doctor-hero.png
+            
+
+
+========== FILE: src\animations\anatomy.animation.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\animations\gallery.animation.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\animations\hero.animation.ts ==========
+
+import { gsap } from "@/lib/gsap";
+
+export function animateHero(root: HTMLElement) {
+  const timeline = gsap.timeline({
+    defaults: {
+      ease: "power3.out",
+    },
+  });
+
+  timeline
+    .fromTo(
+      root.querySelector("[data-hero-background]"),
+      {
+        scale: 1.07,
+      },
+      {
+        scale: 1,
+        duration: 2,
+      },
+      0
+    )
+    .fromTo(
+      root.querySelector("[data-hero-portrait]"),
+      {
+        opacity: 0,
+        x: 40,
+      },
+      {
+        opacity: 1,
+        x: 0,
+        duration: 1.5,
+      },
+      0.1
+    )
+    .fromTo(
+      root.querySelectorAll("[data-hero-reveal]"),
+      {
+        opacity: 0,
+        y: 35,
+      },
+      {
+        opacity: 1,
+        y: 0,
+        stagger: 0.15,
+        duration: 1,
+      },
+      0.25
+    );
+
+  return timeline;
+}
+
+========== FILE: src\animations\reveal.animation.ts ==========
+
+import { gsap } from "@/lib/gsap";
+
+export function animateReveal(element: HTMLElement) {
+  return gsap.fromTo(
+    element,
+    {
+      opacity: 0,
+      y: 35,
+    },
+    {
+      opacity: 1,
+      y: 0,
+      duration: 1,
+      ease: "power3.out",
+
+      scrollTrigger: {
+        trigger: element,
+        start: "top 90%",
+        once: true,
+      },
+    }
+  );
+}
+
+========== FILE: src\animations\timeline.animation.ts ==========
+
+import { gsap } from "@/lib/gsap";
+
+export function animateTimeline(root: HTMLElement) {
+  const line = root.querySelector("[data-journey-line]");
+
+  if (line) {
+    gsap.fromTo(
+      line,
+      {
+        scaleX: 0,
+      },
+      {
+        scaleX: 1,
+        ease: "none",
+        scrollTrigger: {
+          trigger: root,
+          start: "top 85%",
+          end: "bottom 65%",
+          scrub: 1,
+        },
+      }
+    );
+  }
+
+  gsap.fromTo(
+    root.querySelectorAll("[data-journey-step]"),
+    {
+      opacity: 0,
+      y: 25,
+    },
+    {
+      opacity: 1,
+      y: 0,
+      duration: 0.8,
+      stagger: 0.2,
+
+      scrollTrigger: {
+        trigger: root,
+        start: "top 85%",
+        once: true,
+      },
+    }
+  );
+}
+
+========== FILE: src\animations\typography.animation.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\app\globals.css ==========
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  --background: #f6f3ec;
+  --foreground: #252a25;
+
+  --ivory: #f6f3ec;
+  --cream: #ebe7dd;
+  --white: #ffffff;
+
+  --olive: #424b37;
+  --olive-light: #788269;
+  --olive-dark: #293328;
+
+  --charcoal: #151b1c;
+  --muted: #6d7168;
+  --border: #d9d8ce;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Montserrat", Arial, sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ivory: var(--ivory);
+  --color-cream: var(--cream);
+  --color-olive: var(--olive);
+  --color-olive-light: var(--olive-light);
+  --color-olive-dark: var(--olive-dark);
+  --color-charcoal: var(--charcoal);
+  --color-muted: var(--muted);
+  --font-serif: var(--font-display);
+  --font-sans: var(--font-body);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+p {
+  line-height: 1.85;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+@layer base {
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  outline: 2px solid var(--olive-light);
+  outline-offset: 5px;
+}
+
+::selection {
+  background: var(--olive);
+  color: white;
+}
+
+.site-container {
+  width: min(100% - 100px, 1440px);
+  margin-inline: auto;
+}
+
+.section-padding {
+  padding-block: 120px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+}
+
+.display-heading {
+  font-family: var(--font-display);
+  font-size: clamp(44px, 5.5vw, 88px);
+  line-height: 0.98;
+  font-weight: 500;
+}
+
+.display-heading em {
+  font-weight: 400;
+}
+
+.image-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.horizontal-gallery {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.horizontal-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.horizontal-gallery > * {
+  scroll-snap-align: start;
+  flex-shrink: 0;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+@media (max-width: 1024px) {
+  .site-container {
+    width: calc(100% - 64px);
+  }
+
+  .section-padding {
+    padding-block: 90px;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-container {
+    width: calc(100% - 40px);
+  }
+
+  .section-padding {
+    padding-block: 64px;
+  }
+
+  .display-heading {
+    font-size: clamp(42px, 11vw, 60px);
+  }
+
+  body {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/* Premium Navbar Typography */
+
+.navbar-brand-name {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+.navbar-designation {
+  font-family: var(--font-montserrat), sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+}
+
+.navbar-link {
+  font-family: var(--font-montserrat), sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  transition: color 0.3s ease;
+}
+
+.navbar-link:hover {
+  color: #b9c4ad;
+}
+
+/* Premium Appointment Button */
+
+.navbar-appointment {
+  font-family: var(--font-montserrat), sans-serif;
+  font-weight: 500;
+
+  background: transparent !important;
+  color: #f5f2eb !important;
+
+  border: 1px solid #b9c4ad80;
+  border-radius: 0;
+
+  padding: 15px 24px;
+  letter-spacing: -0.02em;
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.navbar-appointment:hover {
+  background: #b9c4ad !important;
+  color: #151c1b !important;
+  border-color: #b9c4ad;
+}
+
+.navbar-appointment svg {
+  transition: transform 0.3s ease;
+}
+
+.navbar-appointment:hover svg {
+  transform: translate(2px, -2px);
+}
+
+/* Light Navbar State */
+
+.navbar-appointment-light {
+  color: #41482f !important;
+  border-color: #41482f;
+}
+
+.navbar-appointment-light:hover {
+  background: #41482f !important;
+  color: #f5f2eb !important;
+}
+
+========== FILE: src\app\layout.tsx ==========
+
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+
+import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
+import SmoothScrollProvider from "@/components/providers/SmoothScrollProvider";
+
+import { Cormorant_Garamond, Montserrat } from "next/font/google";
+
+import "lenis/dist/lenis.css";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: {
+    default: "Aarogya Clinic",
+    template: "%s | Aarogya Clinic",
+  },
+
+  description:
+    "A personalised approach to gastrointestinal and HPB surgical care.",
+};
+
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-cormorant",
+  display: "swap",
+});
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-montserrat",
+  display: "swap",
+});
+
+export default function RootLayout({ children }: { children: ReactNode }) {
+  return (
+    <html lang="en">
+      <body>
+        <SmoothScrollProvider>
+          <Navbar />
+
+          <main id="main-content">{children}</main>
+
+          <Footer />
+        </SmoothScrollProvider>
+      </body>
+    </html>
+  );
+}
+
+
+
+
+========== FILE: src\app\not-found.tsx ==========
+
+import Link from "next/link";
+
+export default function NotFound() {
+  return (
+    <section className="flex min-h-[80vh] items-center justify-center bg-ivory px-6 pt-24">
+      <div className="text-center">
+        <span className="font-serif text-[120px] leading-none text-olive md:text-[180px]">
+          404
+        </span>
+
+        <h1 className="mt-4 font-serif text-5xl">
+          Page not found.
+        </h1>
+
+        <p className="mt-5 text-muted">
+          The page you are looking for is unavailable.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-8 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\page.tsx ==========
+
+import type { Metadata } from "next";
+import HomePage from "@/sections/home/HomePage";
+
+export const metadata: Metadata = {
+  title: "Dr. Arjun Rathore | Aarogya Clinic",
+
+  description:
+    "Explore personalised gastrointestinal, liver and pancreatic surgical care at Aarogya Clinic.",
+};
+
+export default function Page() {
+  return <HomePage />;
+}
+
+========== FILE: src\app\robots.ts ==========
+
+import type { MetadataRoute } from "next";
+import { siteConfig } from "@/config/site.config";
+
+export const dynamic = "force-static";
+
+export default function robots(): MetadataRoute.Robots {
+  const baseUrl = siteConfig.url.replace(/\/$/, "");
+
+  return {
+    rules: {
+      userAgent: "*",
+      ...(baseUrl
+        ? { allow: "/" }
+        : { disallow: "/" }),
+    },
+
+    ...(baseUrl
+      ? {
+          sitemap: `${baseUrl}/sitemap.xml`,
+        }
+      : {}),
+  };
+}
+
+========== FILE: src\app\sitemap.ts ==========
+
+import type { MetadataRoute } from "next";
+
+import { siteConfig } from "@/config/site.config";
+import { specialties } from "@/data/specialties";
+import { treatments } from "@/data/treatments";
+import { articles } from "@/data/articles";
+
+export const dynamic = "force-static";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const baseUrl = siteConfig.url.replace(/\/$/, "");
+
+  if (!baseUrl) {
+    return [];
+  }
+
+  const routes = [
+    "",
+    "/about",
+    "/specialties",
+    "/treatments",
+    "/patient-journey",
+    "/patient-resources",
+    "/clinic",
+    "/research",
+    "/articles",
+    "/appointment",
+    "/contact",
+    "/faq",
+    "/privacy",
+    "/terms",
+    "/disclaimer",
+
+    ...specialties.map(
+      (item) => `/specialties/${item.slug}`
+    ),
+
+    ...treatments.map(
+      (item) => `/treatments/${item.slug}`
+    ),
+
+    ...articles.map(
+      (item) => `/articles/${item.slug}`
+    ),
+  ];
+
+  return routes.map((route) => ({
+    url: `${baseUrl}${route}/`,
+  }));
+}
+
+========== FILE: src\app\about\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          About the Doctor
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\appointment\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Book an Appointment
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\articles\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Health Articles
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\articles\[slug]\page.tsx ==========
+
+import Link from "next/link";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [
+    { slug: "understanding-digestive-health" },
+    { slug: "understanding-liver-health" },
+    { slug: "preparing-for-surgical-recovery" },
+  ];
+}
+
+interface PageProps {
+  params: Promise<{
+    slug: string;
+  }>;
+}
+
+export default async function Page({
+  params,
+}: PageProps) {
+  const { slug } = await params;
+
+  const title = slug.replace(/-/g, " ");
+
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl capitalize text-olive md:text-8xl">
+          {title}
+        </h1>
+
+        <p className="mt-6 text-muted">
+          Detailed information will be available soon.
+        </p>
+
+        <Link
+          href="/articles"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Go Back
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\clinic\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Our Clinic
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\contact\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Contact Us
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\disclaimer\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Medical Disclaimer
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\faq\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Frequently Asked Questions
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\patient-journey\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Patient Journey
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\patient-resources\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Patient Resources
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\patient-resources\[slug]\page.tsx ==========
+
+import Link from "next/link";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [
+    { slug: "consultation-guide" },
+    { slug: "surgery-preparation" },
+    { slug: "recovery-guide" },
+  ];
+}
+
+interface PageProps {
+  params: Promise<{
+    slug: string;
+  }>;
+}
+
+export default async function Page({
+  params,
+}: PageProps) {
+  const { slug } = await params;
+
+  const title = slug.replace(/-/g, " ");
+
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl capitalize text-olive md:text-8xl">
+          {title}
+        </h1>
+
+        <p className="mt-6 text-muted">
+          Detailed information will be available soon.
+        </p>
+
+        <Link
+          href="/patient-resources"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Go Back
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\privacy\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Privacy Policy
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\research\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Research and Publications
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\research\[slug]\page.tsx ==========
+
+import Link from "next/link";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [
+    { slug: "research-overview" },
+  ];
+}
+
+interface PageProps {
+  params: Promise<{
+    slug: string;
+  }>;
+}
+
+export default async function Page({
+  params,
+}: PageProps) {
+  const { slug } = await params;
+
+  const title = slug.replace(/-/g, " ");
+
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl capitalize text-olive md:text-8xl">
+          {title}
+        </h1>
+
+        <p className="mt-6 text-muted">
+          Detailed information will be available soon.
+        </p>
+
+        <Link
+          href="/research"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Go Back
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\specialties\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Our Specialties
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\specialties\[slug]\page.tsx ==========
+
+import Link from "next/link";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [
+    { slug: "gastrointestinal-surgery" },
+    { slug: "liver-surgery" },
+    { slug: "pancreatic-surgery" },
+    { slug: "gi-oncology" },
+  ];
+}
+
+interface PageProps {
+  params: Promise<{
+    slug: string;
+  }>;
+}
+
+export default async function Page({
+  params,
+}: PageProps) {
+  const { slug } = await params;
+
+  const title = slug.replace(/-/g, " ");
+
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl capitalize text-olive md:text-8xl">
+          {title}
+        </h1>
+
+        <p className="mt-6 text-muted">
+          Detailed information will be available soon.
+        </p>
+
+        <Link
+          href="/specialties"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Go Back
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\terms\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Terms of Use
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\treatments\page.tsx ==========
+
+import Link from "next/link";
+
+export default function Page() {
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl text-olive md:text-8xl">
+          Treatments and Procedures
+        </h1>
+
+        <p className="mt-6 text-muted">
+          This page is currently under development.
+        </p>
+
+        <Link
+          href="/"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Return to Homepage
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\app\treatments\[slug]\page.tsx ==========
+
+import Link from "next/link";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [
+    { slug: "liver-surgery" },
+    { slug: "pancreatic-surgery" },
+    { slug: "laparoscopic-surgery" },
+    { slug: "endoscopy" },
+  ];
+}
+
+interface PageProps {
+  params: Promise<{
+    slug: string;
+  }>;
+}
+
+export default async function Page({
+  params,
+}: PageProps) {
+  const { slug } = await params;
+
+  const title = slug.replace(/-/g, " ");
+
+  return (
+    <section className="min-h-[75vh] bg-ivory px-6 pb-24 pt-40">
+      <div className="mx-auto max-w-5xl text-center">
+        <h1 className="font-serif text-6xl capitalize text-olive md:text-8xl">
+          {title}
+        </h1>
+
+        <p className="mt-6 text-muted">
+          Detailed information will be available soon.
+        </p>
+
+        <Link
+          href="/treatments"
+          className="mt-10 inline-block bg-olive px-8 py-4 text-sm text-white"
+        >
+          Go Back
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\components\appointment\AppointmentForm.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\appointment\AppointmentWidget.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\appointment\ConsultationType.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\appointment\DateSelector.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\appointment\TimeSelector.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\layout\Footer.tsx ==========
+
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+
+import Container from "@/components/ui/Container";
+import { footerNavigation } from "@/data/navigation";
+import { siteConfig } from "@/config/site.config";
+
+export default function Footer() {
+  return (
+    <footer className="bg-[#1c251d] text-ivory">
+      <Container className="pb-8 pt-20">
+        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+          <div>
+            <Link
+              href="/"
+              className="inline-flex items-center gap-5"
+            >
+              <span className="font-serif text-6xl tracking-[-0.12em]">
+                AR
+              </span>
+
+              <div className="border-l border-white/20 pl-5">
+                <h2 className="font-serif text-3xl">
+                  {siteConfig.doctorName}
+                </h2>
+
+                <p className="mt-1 text-[10px] uppercase tracking-widest text-white/60">
+                  {siteConfig.designation}
+                </p>
+              </div>
+            </Link>
+
+            <p className="mt-7 max-w-sm text-sm text-white/60">
+              Personalised surgical care, guided by clinical
+              understanding, compassion and clear
+              communication.
+            </p>
+
+            <Link
+              href="/appointment"
+              className="mt-7 inline-flex items-center gap-3 border-b border-white/40 pb-2 text-xs font-semibold"
+            >
+              Request a Consultation
+              <ArrowUpRight size={16} />
+            </Link>
+          </div>
+
+          <div>
+            <h3 className="mb-6 font-serif text-3xl">
+              Explore
+            </h3>
+
+            <div className="space-y-4">
+              {footerNavigation.explore.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="block text-xs text-white/65 transition-colors hover:text-white"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <h3 className="mb-6 font-serif text-3xl">
+              Patient Care
+            </h3>
+
+            <div className="space-y-4">
+              {footerNavigation.patientCare.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="block text-xs text-white/65 transition-colors hover:text-white"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <h3 className="mb-6 font-serif text-3xl">
+              Get in Touch
+            </h3>
+
+            <div className="space-y-4 text-xs text-white/65">
+              {siteConfig.contact.address && (
+                <p>{siteConfig.contact.address}</p>
+              )}
+
+              {siteConfig.contact.phone && (
+                <a
+                  href={`tel:${siteConfig.contact.phone}`}
+                  className="block"
+                >
+                  {siteConfig.contact.phone}
+                </a>
+              )}
+
+              {siteConfig.contact.email && (
+                <a
+                  href={`mailto:${siteConfig.contact.email}`}
+                  className="block"
+                >
+                  {siteConfig.contact.email}
+                </a>
+              )}
+
+              <p>Consultations by appointment.</p>
+
+              <Link href="/contact" className="block">
+                Contact Information
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-16 border-t border-white/15 pt-8">
+          <p className="max-w-4xl text-[11px] leading-relaxed text-white/50">
+            Demonstration website. Medical information is
+            educational and does not replace professional
+            medical advice. Doctor information, services and
+            clinic photographs must be verified before
+            public use.
+          </p>
+
+          <div className="mt-8 flex flex-wrap items-center justify-between gap-6 text-[11px] text-white/50">
+            <span>
+              © {siteConfig.name}. All rights reserved.
+            </span>
+
+            <div className="flex flex-wrap gap-6">
+              {footerNavigation.legal.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="hover:text-white"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+      </Container>
+    </footer>
+  );
+}
+
+========== FILE: src\components\layout\MobileMenu.tsx ==========
+
+"use client";
+
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import { navigation } from "@/data/navigation";
+
+interface MobileMenuProps {
+  open: boolean;
+  onClose: () => void;
+}
+
+export default function MobileMenu({
+  open,
+  onClose,
+}: MobileMenuProps) {
+  if (!open) return null;
+
+  return (
+    <nav
+      aria-label="Mobile navigation"
+      className="absolute left-0 top-full max-h-[80dvh] w-full overflow-y-auto border-t border-black/10 bg-ivory px-6 py-8 text-charcoal xl:hidden"
+    >
+      {navigation.map((item) => (
+        <div
+          key={item.href}
+          className="border-b border-black/10"
+        >
+          <Link
+            href={item.href}
+            onClick={onClose}
+            className="flex items-center justify-between py-4 font-serif text-3xl"
+          >
+            {item.label}
+            <ArrowUpRight size={18} />
+          </Link>
+
+          {item.children?.map((child) => (
+            <Link
+              key={child.href}
+              href={child.href}
+              onClick={onClose}
+              className="block py-2 pl-4 text-sm text-muted"
+            >
+              {child.label}
+            </Link>
+          ))}
+        </div>
+      ))}
+
+      <Link
+        href="/appointment"
+        onClick={onClose}
+        className="mt-8 block bg-olive px-6 py-4 text-center text-sm text-white"
+      >
+        Book Appointment
+      </Link>
+    </nav>
+  );
+}
+
+========== FILE: src\components\layout\Navbar.tsx ==========
+
+"use client";
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { ArrowUpRight, Menu, X } from "lucide-react";
+
+import NavigationLinks from "./NavigationLinks";
+import MobileMenu from "./MobileMenu";
+import { doctor } from "@/data/doctor";
+
+export default function Navbar() {
+  const pathname = usePathname();
+
+  const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const isHome = pathname === "/";
+
+  const solid = scrolled || !isHome || menuOpen;
+
+  useEffect(() => {
+    function handleScroll() {
+      setScrolled(window.scrollY > 40);
+    }
+
+    handleScroll();
+
+    window.addEventListener("scroll", handleScroll, {
+      passive: true,
+    });
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
+  return (
+    <header
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
+        solid
+          ? "border-b border-black/5 bg-ivory text-charcoal"
+          : "border-b border-white/15 bg-transparent text-white"
+      }`}
+    >
+      <div className="mx-auto flex h-[88px] max-w-[1800px] items-center justify-between gap-5 px-5 md:px-10">
+        <Link
+          href="/"
+          className="flex shrink-0 items-center gap-3"
+          onClick={() => setMenuOpen(false)}
+        >
+          <span className="font-serif text-[42px] leading-none tracking-[-0.14em]">
+            AR
+          </span>
+
+          <span className="border-l border-current/20 pl-4">
+            <span className="block font-serif text-[28px] leading-tight">
+              {doctor.name}
+            </span>
+
+            <span className="block text-[12px] font-medium uppercase tracking-[0.16em] opacity-70">
+              {doctor.designation}
+            </span>
+          </span>
+        </Link>
+
+        <NavigationLinks />
+
+        <Link
+          href="/appointment"
+          className={`navbar-appointment inline-flex items-center justify-center gap-5 text-[18px] ${
+            solid ? "navbar-appointment-light" : ""
+          }`}
+        >
+          Book Appointment
+          <ArrowUpRight size={17} strokeWidth={1.4} />
+        </Link>
+
+        <button
+          type="button"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label={menuOpen ? "Close menu" : "Open menu"}
+          aria-expanded={menuOpen}
+          className="p-2 xl:hidden"
+        >
+          {menuOpen ? <X size={28} /> : <Menu size={28} />}
+        </button>
+      </div>
+
+      <MobileMenu open={menuOpen} onClose={() => setMenuOpen(false)} />
+    </header>
+  );
+}
+
+
+========== FILE: src\components\layout\NavigationLinks.tsx ==========
+
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { ChevronDown } from "lucide-react";
+import { navigation } from "@/data/navigation";
+
+export default function NavigationLinks() {
+  const pathname = usePathname();
+
+  return (
+    <nav
+      aria-label="Main navigation"
+      className="hidden items-center gap-6 xl:flex 2xl:gap-8"
+    >
+      {navigation.map((item) => {
+        const active =
+          item.href === "/"
+            ? pathname === "/"
+            : pathname.startsWith(item.href);
+
+        return (
+          <div key={item.href} className="group relative">
+            <Link
+              href={item.href}
+              aria-current={active ? "page" : undefined}
+              className="relative flex items-center gap-1 whitespace-nowrap py-4 text-[20px] font-medium"
+            >
+              {item.label}
+
+              {item.children && (
+                <ChevronDown size={12} />
+              )}
+
+              <span
+                className={`absolute bottom-2 left-0 h-px bg-current transition-all duration-300 ${
+                  active
+                    ? "w-full"
+                    : "w-0 group-hover:w-full"
+                }`}
+              />
+            </Link>
+
+            {item.children && (
+              <div className="invisible absolute left-0 top-full min-w-[220px] translate-y-2 border border-black/5 bg-ivory p-3 text-charcoal opacity-0 shadow-lg transition-all group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+                {item.children.map((child) => (
+                  <Link
+                    key={child.href}
+                    href={child.href}
+                    className="block px-4 py-3 text-xs transition-colors hover:bg-cream"
+                  >
+                    {child.label}
+                  </Link>
+                ))}
+              </div>
+            )}
+          </div>
+        );
+      })}
+    </nav>
+  );
+}
+
+========== FILE: src\components\medical\AnatomyIllustration.tsx ==========
+
+"use client";
+
+import { motion, AnimatePresence } from "motion/react";
+import type { Specialty } from "@/types/specialty";
+
+export default function AnatomyIllustration({
+  specialty,
+}: {
+  specialty: Specialty;
+}) {
+  return (
+    <div className="relative flex min-h-[350px] items-center justify-center overflow-hidden md:min-h-[500px]">
+      <div className="absolute h-[85%] w-[85%] rounded-full border border-olive/10" />
+
+      <div className="absolute h-[65%] w-[65%] rounded-full border border-olive/10" />
+
+      <AnimatePresence mode="wait">
+        <motion.img
+          key={specialty.id}
+          src={specialty.anatomy}
+          alt={`${specialty.name} anatomical illustration`}
+          initial={{ opacity: 0, scale: 0.96 }}
+          animate={{ opacity: 1, scale: 1 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.35 }}
+          className="relative z-10 h-[280px] w-[80%] object-contain md:h-[380px]"
+        />
+      </AnimatePresence>
+    </div>
+  );
+}
+
+========== FILE: src\components\medical\ArticleCard.tsx ==========
+
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import type { Article } from "@/types/article";
+
+export default function ArticleCard({
+  article,
+}: {
+  article: Article;
+}) {
+  return (
+    <Link
+      href={`/articles/${article.slug}`}
+      className="group block"
+    >
+      <div className="aspect-[16/11] overflow-hidden bg-cream">
+        <img
+          src={article.image}
+          alt={article.title}
+          loading="lazy"
+          className="image-cover transition-transform duration-700 group-hover:scale-105"
+        />
+      </div>
+
+      <div className="flex items-center justify-between gap-4 py-5 text-[10px] font-medium uppercase tracking-wider text-muted">
+        <span>{article.category}</span>
+        <span>{article.readTime}</span>
+      </div>
+
+      <h3 className="font-serif text-4xl">
+        {article.title}
+      </h3>
+
+      <p className="mt-4 text-sm text-muted">
+        {article.description}
+      </p>
+
+      <div className="mt-6 flex items-center gap-3 border-b border-black/10 pb-5 text-xs font-semibold text-olive">
+        Read Article
+        <ArrowUpRight size={16} />
+      </div>
+    </Link>
+  );
+}
+
+========== FILE: src\components\medical\QualificationCard.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\medical\ResearchCard.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\medical\ResourceCard.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\medical\SpecialtyCard.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\medical\TreatmentCard.tsx ==========
+
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import type { Treatment } from "@/types/treatment";
+
+export default function TreatmentCard({
+  treatment,
+}: {
+  treatment: Treatment;
+}) {
+  return (
+    <Link
+      href={`/treatments/${treatment.slug}`}
+      className="group block"
+    >
+      <div className="relative aspect-[4/4.5] overflow-hidden bg-cream">
+        <img
+          src={treatment.image}
+          alt={treatment.name}
+          loading="lazy"
+          className="image-cover transition-transform duration-700 group-hover:scale-105"
+        />
+
+        <span className="absolute left-5 top-5 bg-ivory px-4 py-2 text-[10px] font-medium uppercase tracking-wider">
+          {treatment.category}
+        </span>
+      </div>
+
+      <div className="flex items-start justify-between gap-5 border-b border-black/10 py-7">
+        <div>
+          <h3 className="font-serif text-4xl">
+            {treatment.name}
+          </h3>
+
+          <p className="mt-3 text-sm text-muted">
+            {treatment.description}
+          </p>
+        </div>
+
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-olive/30 transition-colors group-hover:bg-olive group-hover:text-white">
+          <ArrowUpRight size={19} strokeWidth={1.4} />
+        </span>
+      </div>
+    </Link>
+  );
+}
+
+========== FILE: src\components\providers\SmoothScrollProvider.tsx ==========
+
+"use client";
+
+import { useEffect, type ReactNode } from "react";
+import Lenis from "lenis";
+import { gsap, ScrollTrigger } from "@/lib/gsap";
+import useReducedMotion from "@/hooks/useReducedMotion";
+
+export default function SmoothScrollProvider({
+  children,
+}: {
+  children: ReactNode;
+}) {
+  const reducedMotion = useReducedMotion();
+
+  useEffect(() => {
+    if (reducedMotion) return;
+
+    const lenis = new Lenis({
+      duration: 1.2,
+      smoothWheel: true,
+      syncTouch: false,
+      easing: (t) =>
+        Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    });
+
+    lenis.on("scroll", ScrollTrigger.update);
+
+    const update = (time: number) => {
+      lenis.raf(time * 1000);
+    };
+
+    gsap.ticker.add(update);
+
+    return () => {
+      gsap.ticker.remove(update);
+      lenis.destroy();
+    };
+  }, [reducedMotion]);
+
+  return <>{children}</>;
+}
+
+========== FILE: src\components\shared\ClinicHours.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\shared\ContactDetails.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\shared\MedicalDisclaimer.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\shared\PageCTA.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\shared\Testimonials.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\shared\WhatsAppButton.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\ui\Accordion.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\ui\Breadcrumb.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\ui\Button.tsx ==========
+
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import type { ReactNode } from "react";
+import { cn } from "@/lib/utils";
+
+interface ButtonProps {
+  children: ReactNode;
+  href: string;
+  variant?: "primary" | "outline" | "light" | "ghost";
+  className?: string;
+  arrow?: boolean;
+}
+
+export default function Button({
+  children,
+  href,
+  variant = "primary",
+  className,
+  arrow = true,
+}: ButtonProps) {
+  const variants = {
+    primary:
+      "bg-olive text-white hover:bg-olive-dark",
+
+    outline:
+      "border border-current bg-transparent hover:bg-current/5",
+
+    light:
+      "bg-ivory text-charcoal hover:bg-white",
+
+    ghost:
+      "bg-transparent underline underline-offset-8",
+  };
+
+  return (
+    <Link
+      href={href}
+      className={cn(
+        "group inline-flex min-h-[54px] items-center justify-center gap-5 px-7 py-4 text-[12px] font-semibold transition-colors duration-300",
+        variants[variant],
+        className
+      )}
+    >
+      {children}
+
+      {arrow && (
+        <ArrowUpRight
+          size={17}
+          strokeWidth={1.5}
+          className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+        />
+      )}
+    </Link>
+  );
+}
+
+========== FILE: src\components\ui\Container.tsx ==========
+
+import type { ReactNode } from "react";
+import { cn } from "@/lib/utils";
+
+export default function Container({
+  children,
+  className,
+}: {
+  children: ReactNode;
+  className?: string;
+}) {
+  return (
+    <div className={cn("site-container", className)}>
+      {children}
+    </div>
+  );
+}
+
+========== FILE: src\components\ui\ImageReveal.tsx ==========
+
+"use client";
+
+import { useRef, type ReactNode } from "react";
+import { gsap, useGSAP } from "@/lib/gsap";
+import useReducedMotion from "@/hooks/useReducedMotion";
+
+interface ImageRevealProps {
+  children: ReactNode;
+  className?: string;
+}
+
+export default function ImageReveal({
+  children,
+  className = "",
+}: ImageRevealProps) {
+  const ref = useRef<HTMLDivElement>(null);
+  const reducedMotion = useReducedMotion();
+
+  useGSAP(
+    () => {
+      if (!ref.current || reducedMotion) return;
+
+      gsap.fromTo(
+        ref.current,
+        {
+          clipPath: "inset(8% 0 8% 0)",
+          opacity: 0.6,
+        },
+        {
+          clipPath: "inset(0% 0 0% 0)",
+          opacity: 1,
+          duration: 1.3,
+          ease: "power3.out",
+
+          scrollTrigger: {
+            trigger: ref.current,
+            start: "top 90%",
+            once: true,
+          },
+        }
+      );
+    },
+    {
+      scope: ref,
+      dependencies: [reducedMotion],
+      revertOnUpdate: true,
+    }
+  );
+
+  return (
+    <div ref={ref} className={`overflow-hidden ${className}`}>
+      {children}
+    </div>
+  );
+}
+
+========== FILE: src\components\ui\Modal.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\ui\PageHero.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\components\ui\SectionHeading.tsx ==========
+
+import type { ReactNode } from "react";
+import { cn } from "@/lib/utils";
+
+interface SectionHeadingProps {
+  eyebrow?: string;
+  title: ReactNode;
+  description?: string;
+  align?: "left" | "center";
+  className?: string;
+}
+
+export default function SectionHeading({
+  eyebrow,
+  title,
+  description,
+  align = "left",
+  className,
+}: SectionHeadingProps) {
+  return (
+    <div
+      className={cn(
+        align === "center" && "mx-auto text-center",
+        className
+      )}
+    >
+      {eyebrow && (
+        <span className="eyebrow mb-6 text-olive-light">
+          {eyebrow}
+        </span>
+      )}
+
+      <h2 className="display-heading">
+        {title}
+      </h2>
+
+      {description && (
+        <p
+          className={cn(
+            "mt-6 max-w-xl text-muted",
+            align === "center" && "mx-auto"
+          )}
+        >
+          {description}
+        </p>
+      )}
+    </div>
+  );
+}
+
+========== FILE: src\components\ui\TextReveal.tsx ==========
+
+"use client";
+
+import { useRef, type ReactNode } from "react";
+import { useGSAP } from "@/lib/gsap";
+import { animateReveal } from "@/animations/reveal.animation";
+import useReducedMotion from "@/hooks/useReducedMotion";
+
+interface TextRevealProps {
+  children: ReactNode;
+  className?: string;
+}
+
+export default function TextReveal({
+  children,
+  className = "",
+}: TextRevealProps) {
+  const ref = useRef<HTMLDivElement>(null);
+  const reducedMotion = useReducedMotion();
+
+  useGSAP(
+    () => {
+      if (!ref.current || reducedMotion) return;
+
+      animateReveal(ref.current);
+    },
+    {
+      scope: ref,
+      dependencies: [reducedMotion],
+      revertOnUpdate: true,
+    }
+  );
+
+  return (
+    <div ref={ref} className={className}>
+      {children}
+    </div>
+  );
+}
+
+========== FILE: src\components\ui\VideoModal.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\config\animation.config.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\config\site.config.ts ==========
+
+const contact = {
+  phone: "",
+  phoneHref: "",
+  email: "",
+  whatsapp: "",
+  address: "",
+  city: "",
+  country: "India",
+  clinicHours: "Contact the clinic for consultation hours",
+};
+
+const designation = "Gastrointestinal & HPB Surgery";
+
+export const siteConfig = {
+  name: "Aarogya Clinic",
+
+  shortName: "Aarogya",
+
+  tagline: "Precision. Care. Human.",
+
+  description:
+    "A patient-centred approach to gastrointestinal, liver and pancreatic surgical care.",
+
+  url: "",
+
+  doctorName: "Dr. Arjun Rathore",
+
+  designation,
+
+  specialization: designation,
+
+  contact,
+
+  ...contact,
+
+  appointmentUrl: "/appointment",
+
+  contactUrl: "/contact",
+
+  logo: "/images/branding/logo.svg",
+
+  logoLight: "/images/branding/logo-light.svg",
+
+  ogImage: "/images/home/doctor-portrait.webp",
+
+  socialLinks: {
+    instagram: "",
+    facebook: "",
+    linkedin: "",
+    youtube: "",
+  },
+
+  keywords: [
+    "Aarogya Clinic",
+    "Gastrointestinal Surgery",
+    "HPB Surgery",
+    "Liver Surgery",
+    "Pancreatic Surgery",
+    "Digestive Health",
+    "Laparoscopic Surgery",
+    "Surgical Consultation",
+  ],
+};
+
+export type SiteConfig = typeof siteConfig;
+
+========== FILE: src\data\appointments.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\data\articles.ts ==========
+
+import type { Article } from "@/types/article";
+import { images } from "@/data/images";
+
+export const articles: Article[] = [
+  {
+    id: "01",
+    slug: "understanding-digestive-health",
+    title: "Understanding Your Digestive Health",
+    category: "Digestive Health",
+    description:
+      "An introduction to digestive health and preparing for a medical consultation.",
+    image: images.articles.digestiveHealth,
+    readTime: "5 min read",
+  },
+  {
+    id: "02",
+    slug: "understanding-liver-health",
+    title: "A Closer Look at Liver Health",
+    category: "Liver Health",
+    description:
+      "Understanding the role of the liver and discussing concerns with your doctor.",
+    image: images.articles.liverHealth,
+    readTime: "6 min read",
+  },
+  {
+    id: "03",
+    slug: "preparing-for-surgical-recovery",
+    title: "Preparing for Surgical Recovery",
+    category: "Patient Care",
+    description:
+      "Questions to discuss with your surgical team before and after treatment.",
+    image: images.articles.recovery,
+    readTime: "4 min read",
+  },
+];
+
+========== FILE: src\data\career.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\data\contact.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\data\doctor.ts ==========
+
+export const doctor = {
+  name: "Dr. Arjun Rathore",
+  designation: "GI & HPB Surgeon",
+  clinic: "Aarogya Clinic",
+
+  headline: "Precision. Care. Human.",
+
+  introduction:
+    "A thoughtful approach to complex surgical care.",
+
+  description:
+    "Focused on gastrointestinal, liver and pancreatic surgical care, with an emphasis on informed decisions, individual treatment planning and compassionate patient support.",
+
+  philosophy:
+    "Every patient deserves to understand their condition, participate in their treatment decisions and feel supported throughout their journey.",
+
+  expertise: [
+    "Gastrointestinal Surgery",
+    "Hepatobiliary Surgery",
+    "Pancreatic Surgery",
+    "Minimally Invasive Surgery",
+  ],
+
+  credentials: [] as string[],
+};
+
+========== FILE: src\data\facilities.ts ==========
+
+import { images } from "@/data/images";
+
+export const facilities = [
+  {
+    id: "01",
+    name: "Reception & Lounge",
+    image: images.clinic.reception,
+    description: "A welcoming environment.",
+  },
+  {
+    id: "02",
+    name: "Consultation Room",
+    image: images.clinic.consultationRoom,
+    description: "A private space for conversations.",
+  },
+  {
+    id: "03",
+    name: "Surgical Facilities",
+    image: images.clinic.operationTheatre,
+    description: "Illustrative surgical environment.",
+  },
+  {
+    id: "04",
+    name: "Patient Waiting Area",
+    image: images.clinic.waitingArea,
+    description: "A comfortable patient experience.",
+  },
+];
+
+========== FILE: src\data\faqs.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\data\images.ts ==========
+
+const BASE = "https://images.unsplash.com";
+
+function photo(
+  id: string,
+  width = 1200,
+  quality = 85
+) {
+  return `${BASE}/${id}?auto=format&fit=crop&w=${width}&q=${quality}`;
+}
+
+export const images = {
+  home: {
+    heroBackground: photo(
+      "photo-1519494026892-80bbd2d6fd0d",
+      2400
+    ),
+
+    doctorHero: "/images/home/doctor-hero.png",
+
+    doctorPortrait:
+      "/images/home/doctor-portrait.webp",
+
+    clinicIntro: photo(
+      "photo-1538108149393-fbbd81895907",
+      1800
+    ),
+  },
+
+  about: {
+    doctorOffice:
+      "/images/about/doctor-office.webp",
+
+    doctorSurgery: photo(
+      "photo-1551076805-e1869033e561",
+      1600
+    ),
+
+    consultation: photo(
+      "photo-1576091160399-112ba8d25d1d",
+      1600
+    ),
+  },
+
+  specialties: {
+    hero: photo(
+      "photo-1538108149393-fbbd81895907",
+      1800
+    ),
+
+    gastroenterology:
+      "/images/specialties/gastroenterology.webp",
+
+    hepatology:
+      "/images/specialties/hepatology.webp",
+
+    pancreatic:
+      "/images/specialties/pancreatic-surgery.webp",
+
+    oncology:
+      "/images/specialties/gi-oncology.webp",
+
+    preventive:
+      "/images/specialties/preventive-care.webp",
+  },
+
+  anatomy: {
+    liver: "/images/anatomy/liver.svg",
+    pancreas: "/images/anatomy/pancreas.svg",
+    stomach: "/images/anatomy/stomach.svg",
+    intestine: "/images/anatomy/intestine.svg",
+    digestiveSystem:
+      "/images/anatomy/digestive-system.svg",
+  },
+
+  treatments: {
+    hero: photo(
+      "photo-1516549655169-df83a0774514",
+      1800
+    ),
+
+    liver: "/images/treatments/liver-surgery.webp",
+    pancreas: "/images/treatments/pancreas-surgery.webp",
+    laparoscopic:
+      "/images/treatments/laparoscopic-surgery.webp",
+    endoscopy: "/images/treatments/endoscopy.webp",
+    bariatric: "/images/treatments/bariatric-surgery.webp",
+  },
+
+  clinic: {
+    reception: photo(
+      "photo-1519494026892-80bbd2d6fd0d",
+      1800
+    ),
+
+    waitingArea:
+      "/images/clinic/waiting-area.webp",
+
+    consultationRoom:
+      "/images/clinic/consultation-room.webp",
+
+    operationTheatre: photo(
+      "photo-1551076805-e1869033e561",
+      1600
+    ),
+
+    diagnosticRoom:
+      "/images/clinic/diagnostic-room.webp",
+
+    exterior:
+      "/images/clinic/clinic-exterior.webp",
+  },
+
+  patientCare: {
+    hero: photo(
+      "photo-1576091160399-112ba8d25d1d",
+      1800
+    ),
+
+    consultation:
+      "/images/patient-care/consultation.webp",
+
+    diagnosis:
+      "/images/patient-care/diagnosis.webp",
+
+    treatment:
+      "/images/patient-care/treatment.webp",
+
+    recovery:
+      "/images/patient-care/recovery.webp",
+  },
+
+  research: {
+    hero: photo(
+      "photo-1532094349884-543bc11b234d",
+      1800
+    ),
+
+    laboratory:
+      "/images/research/medical-research.webp",
+
+    conference:
+      "/images/research/conference.webp",
+  },
+
+  contact: {
+    hero: "/images/contact/hero.webp",
+  },
+
+  articles: {
+    digestiveHealth:
+      "/images/articles/digestive-health.webp",
+
+    liverHealth:
+      "/images/articles/liver-health.webp",
+
+    recovery:
+      "/images/articles/surgical-recovery.webp",
+  },
+};
+
+========== FILE: src\data\memberships.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\data\navigation.ts ==========
+
+export interface NavigationItem {
+  label: string;
+  href: string;
+  children?: NavigationItem[];
+}
+
+export const navigation: NavigationItem[] = [
+  {
+    label: "Home",
+    href: "/",
+  },
+  {
+    label: "About",
+    href: "/about",
+  },
+  {
+    label: "Specialties",
+    href: "/specialties",
+    children: [
+      {
+        label: "All Specialties",
+        href: "/specialties",
+      },
+      {
+        label: "Gastrointestinal Surgery",
+        href: "/specialties/gastrointestinal-surgery",
+      },
+      {
+        label: "Liver Surgery",
+        href: "/specialties/liver-surgery",
+      },
+      {
+        label: "Pancreatic Surgery",
+        href: "/specialties/pancreatic-surgery",
+      },
+      {
+        label: "GI Oncology",
+        href: "/specialties/gi-oncology",
+      },
+    ],
+  },
+  {
+    label: "Treatments",
+    href: "/treatments",
+    children: [
+      {
+        label: "All Treatments",
+        href: "/treatments",
+      },
+      {
+        label: "Liver Surgery",
+        href: "/treatments/liver-surgery",
+      },
+      {
+        label: "Pancreatic Surgery",
+        href: "/treatments/pancreatic-surgery",
+      },
+      {
+        label: "Laparoscopic Surgery",
+        href: "/treatments/laparoscopic-surgery",
+      },
+      {
+        label: "Endoscopy",
+        href: "/treatments/endoscopy",
+      },
+    ],
+  },
+  {
+    label: "Patient Care",
+    href: "/patient-journey",
+    children: [
+      {
+        label: "Patient Journey",
+        href: "/patient-journey",
+      },
+      {
+        label: "Patient Resources",
+        href: "/patient-resources",
+      },
+      {
+        label: "Our Clinic",
+        href: "/clinic",
+      },
+      {
+        label: "Frequently Asked Questions",
+        href: "/faq",
+      },
+    ],
+  },
+  {
+    label: "Research",
+    href: "/research",
+  },
+  {
+    label: "Contact",
+    href: "/contact",
+  },
+];
+
+const explore: NavigationItem[] = [
+  {
+    label: "Home",
+    href: "/",
+  },
+  {
+    label: "About the Doctor",
+    href: "/about",
+  },
+  {
+    label: "Our Clinic",
+    href: "/clinic",
+  },
+  {
+    label: "Patient Journey",
+    href: "/patient-journey",
+  },
+  {
+    label: "Research",
+    href: "/research",
+  },
+  {
+    label: "Health Articles",
+    href: "/articles",
+  },
+  {
+    label: "Contact",
+    href: "/contact",
+  },
+];
+
+export const footerNavigation = {
+  explore,
+
+  quickLinks: explore,
+
+  specialties: [
+    {
+      label: "Gastrointestinal Surgery",
+      href: "/specialties/gastrointestinal-surgery",
+    },
+    {
+      label: "Liver Surgery",
+      href: "/specialties/liver-surgery",
+    },
+    {
+      label: "Pancreatic Surgery",
+      href: "/specialties/pancreatic-surgery",
+    },
+    {
+      label: "GI Oncology",
+      href: "/specialties/gi-oncology",
+    },
+  ],
+
+  treatments: [
+    {
+      label: "Liver Surgery",
+      href: "/treatments/liver-surgery",
+    },
+    {
+      label: "Pancreatic Surgery",
+      href: "/treatments/pancreatic-surgery",
+    },
+    {
+      label: "Laparoscopic Surgery",
+      href: "/treatments/laparoscopic-surgery",
+    },
+    {
+      label: "Endoscopy",
+      href: "/treatments/endoscopy",
+    },
+  ],
+
+  patientCare: [
+    {
+      label: "Book an Appointment",
+      href: "/appointment",
+    },
+    {
+      label: "Patient Journey",
+      href: "/patient-journey",
+    },
+    {
+      label: "Patient Resources",
+      href: "/patient-resources",
+    },
+    {
+      label: "FAQs",
+      href: "/faq",
+    },
+  ],
+
+  legal: [
+    {
+      label: "Privacy Policy",
+      href: "/privacy",
+    },
+    {
+      label: "Terms of Use",
+      href: "/terms",
+    },
+    {
+      label: "Medical Disclaimer",
+      href: "/disclaimer",
+    },
+  ],
+};
+
+========== FILE: src\data\patient-journey.ts ==========
+
+export const patientJourney = [
+  {
+    id: "01",
+    title: "First Consultation",
+    description:
+      "Understand your concerns, medical history and individual healthcare needs.",
+  },
+  {
+    id: "02",
+    title: "Diagnosis & Assessment",
+    description:
+      "Review relevant investigations and discuss the available treatment options.",
+  },
+  {
+    id: "03",
+    title: "Personalised Treatment",
+    description:
+      "Develop a treatment plan based on your condition and informed preferences.",
+  },
+  {
+    id: "04",
+    title: "Recovery & Follow-up",
+    description:
+      "Receive appropriate recovery guidance and planned follow-up care.",
+  },
+];
+
+========== FILE: src\data\patient-resources.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\data\qualifications.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\data\research.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\data\specialties.ts ==========
+
+import type { Specialty } from "@/types/specialty";
+import { images } from "@/data/images";
+
+export const specialties: Specialty[] = [
+  {
+    id: "01",
+    slug: "gastrointestinal-surgery",
+    name: "Gastrointestinal Surgery",
+    shortName: "Digestive Health",
+    description:
+      "Assessment and surgical management of conditions affecting the digestive system.",
+    image: images.specialties.gastroenterology,
+    anatomy: images.anatomy.stomach,
+    conditions: [
+      "Stomach disorders",
+      "Intestinal conditions",
+      "Gastrointestinal tumours",
+    ],
+  },
+  {
+    id: "02",
+    slug: "liver-surgery",
+    name: "Liver & Hepatobiliary Surgery",
+    shortName: "Liver Care",
+    description:
+      "Specialised evaluation and surgical treatment planning for liver and biliary conditions.",
+    image: images.specialties.hepatology,
+    anatomy: images.anatomy.liver,
+    conditions: [
+      "Liver tumours",
+      "Gallbladder disorders",
+      "Biliary conditions",
+    ],
+  },
+  {
+    id: "03",
+    slug: "pancreatic-surgery",
+    name: "Pancreatic Surgery",
+    shortName: "Pancreatic Care",
+    description:
+      "Individualised surgical assessment for complex pancreatic conditions.",
+    image: images.specialties.pancreatic,
+    anatomy: images.anatomy.pancreas,
+    conditions: [
+      "Pancreatic cysts",
+      "Pancreatic tumours",
+      "Selected pancreatic disorders",
+    ],
+  },
+  {
+    id: "04",
+    slug: "gi-oncology",
+    name: "Gastrointestinal Oncology",
+    shortName: "GI Oncology",
+    description:
+      "Multidisciplinary treatment planning for cancers of the digestive system.",
+    image: images.specialties.oncology,
+    anatomy: images.anatomy.intestine,
+    conditions: [
+      "Colorectal cancer",
+      "Gastric cancer",
+      "Digestive system tumours",
+    ],
+  },
+];
+
+========== FILE: src\data\testimonials.ts ==========
+
+export interface Testimonial {
+  id: string;
+  name: string;
+  quote: string;
+  treatment?: string;
+}
+
+export const testimonials: Testimonial[] = [];
+
+========== FILE: src\data\treatments.ts ==========
+
+import type { Treatment } from "@/types/treatment";
+import { images } from "@/data/images";
+
+export const treatments: Treatment[] = [
+  {
+    id: "01",
+    slug: "liver-surgery",
+    name: "Liver Surgery",
+    category: "Hepatobiliary",
+    description:
+      "Surgical evaluation and treatment planning for selected liver conditions.",
+    image: images.treatments.liver,
+    featured: true,
+  },
+  {
+    id: "02",
+    slug: "pancreatic-surgery",
+    name: "Pancreatic Surgery",
+    category: "HPB Surgery",
+    description:
+      "Personalised assessment and management of complex pancreatic disorders.",
+    image: images.treatments.pancreas,
+    featured: true,
+  },
+  {
+    id: "03",
+    slug: "laparoscopic-surgery",
+    name: "Laparoscopic Surgery",
+    category: "Minimally Invasive",
+    description:
+      "Minimally invasive surgical options where clinically appropriate.",
+    image: images.treatments.laparoscopic,
+    featured: true,
+  },
+  {
+    id: "04",
+    slug: "endoscopy",
+    name: "Endoscopic Procedures",
+    category: "Digestive Health",
+    description:
+      "Evaluation of endoscopic options for selected digestive conditions.",
+    image: images.treatments.endoscopy,
+    featured: false,
+  },
+];
+
+========== FILE: src\hooks\useMediaQuery.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\hooks\useMounted.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\hooks\useReducedMotion.ts ==========
+
+"use client";
+
+import { useEffect, useState } from "react";
+
+export default function useReducedMotion() {
+  const [reducedMotion, setReducedMotion] = useState(false);
+
+  useEffect(() => {
+    const query = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    );
+
+    function update() {
+      setReducedMotion(query.matches);
+    }
+
+    update();
+
+    query.addEventListener("change", update);
+
+    return () => {
+      query.removeEventListener("change", update);
+    };
+  }, []);
+
+  return reducedMotion;
+}
+
+========== FILE: src\hooks\useScrollProgress.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\lib\appointment.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\lib\gsap.ts ==========
+
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useGSAP } from "@gsap/react";
+
+gsap.registerPlugin(useGSAP);
+
+if (typeof window !== "undefined") {
+  gsap.registerPlugin(ScrollTrigger);
+}
+
+export {
+  gsap,
+  ScrollTrigger,
+  useGSAP,
+};
+
+========== FILE: src\lib\seo.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\lib\utils.ts ==========
+
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
+
+========== FILE: src\lib\validation.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\about\AboutHero.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\about\AreasOfExpertise.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\about\CareerTimeline.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\about\DoctorBiography.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\about\Memberships.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\about\Qualifications.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\about\TreatmentPhilosophy.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\appointment\AppointmentDetails.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\appointment\AppointmentHero.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\articles\ArticleContent.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\articles\ArticlesGrid.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\articles\ArticlesHero.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\clinic\ClinicHero.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\clinic\ClinicIntroduction.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\clinic\ClinicTour.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\clinic\FacilitiesGallery.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\clinic\MedicalTechnology.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\contact\ClinicLocation.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\contact\ContactFAQ.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\contact\ContactForm.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\contact\ContactHero.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\contact\ContactInformation.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\home\AnatomyExplorer.tsx ==========
+
+"use client";
+
+import { useState } from "react";
+import { ArrowUpRight } from "lucide-react";
+import { motion, AnimatePresence } from "motion/react";
+
+import Container from "@/components/ui/Container";
+import SectionHeading from "@/components/ui/SectionHeading";
+import Button from "@/components/ui/Button";
+import AnatomyIllustration from "@/components/medical/AnatomyIllustration";
+
+import { specialties } from "@/data/specialties";
+
+export default function AnatomyExplorer() {
+  const [active, setActive] = useState(0);
+
+  const specialty = specialties[active];
+
+  return (
+    <section className="section-padding bg-cream">
+      <Container>
+        <SectionHeading
+          eyebrow="Areas of expertise"
+          title={
+            <>
+              Understanding
+              <br />
+              <em className="text-olive">your care.</em>
+            </>
+          }
+          description="Explore our areas of surgical expertise and learn more about the conditions they address."
+        />
+
+        <div className="mt-16 grid items-center gap-8 lg:grid-cols-[0.85fr_1.2fr_0.9fr]">
+          <div className="flex flex-col">
+            {specialties.map((item, index) => (
+              <button
+                key={item.id}
+                type="button"
+                aria-pressed={active === index}
+                onClick={() => setActive(index)}
+                className={`group flex items-center justify-between gap-4 border-b border-olive/20 px-5 py-6 text-left transition-colors duration-300 ${
+                  active === index
+                    ? "bg-olive text-white"
+                    : "hover:bg-olive/5"
+                }`}
+              >
+                <span>
+                  <span className="block text-[10px] opacity-60">
+                    {item.id}
+                  </span>
+
+                  <span className="mt-1 block font-serif text-3xl">
+                    {item.shortName}
+                  </span>
+                </span>
+
+                <ArrowUpRight size={19} strokeWidth={1.4} />
+              </button>
+            ))}
+          </div>
+
+          <AnatomyIllustration specialty={specialty} />
+
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={specialty.id}
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -8 }}
+              transition={{ duration: 0.25 }}
+            >
+              <span className="text-xs font-medium uppercase tracking-widest text-muted">
+                Specialty {specialty.id}
+              </span>
+
+              <h3 className="mt-5 font-serif text-4xl md:text-5xl">
+                {specialty.name}
+              </h3>
+
+              <p className="mt-5 text-sm text-muted">
+                {specialty.description}
+              </p>
+
+              <div className="mt-7 space-y-3 border-t border-olive/20 pt-6">
+                {specialty.conditions.map((condition) => (
+                  <div
+                    key={condition}
+                    className="flex items-center gap-3 text-xs"
+                  >
+                    <span className="h-1 w-1 rounded-full bg-olive" />
+
+                    {condition}
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-8">
+                <Button
+                  href={`/specialties/${specialty.slug}`}
+                >
+                  Explore Specialty
+                </Button>
+              </div>
+            </motion.div>
+          </AnimatePresence>
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+========== FILE: src\sections\home\CarePhilosophy.tsx ==========
+
+import { HeartHandshake, ShieldCheck, MessagesSquare } from "lucide-react";
+
+import Container from "@/components/ui/Container";
+import TextReveal from "@/components/ui/TextReveal";
+
+const principles = [
+  {
+    icon: HeartHandshake,
+    title: "Patient-centred care",
+    description:
+      "Your individual concerns and preferences guide the treatment conversation.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Evidence-informed decisions",
+    description:
+      "Treatment options are considered according to clinical evidence and individual needs.",
+  },
+  {
+    icon: MessagesSquare,
+    title: "Clear communication",
+    description:
+      "Understand your condition, available options and the next steps in your care.",
+  },
+];
+
+export default function CarePhilosophy() {
+  return (
+    <section className="section-padding bg-olive-dark text-ivory">
+      <Container>
+        <TextReveal className="mx-auto max-w-5xl text-center">
+          <span className="eyebrow mb-9 text-white/60">
+            Our philosophy
+          </span>
+
+          <h2 className="font-serif text-[clamp(46px,6.5vw,100px)] leading-[1.03]">
+            Behind every diagnosis
+            <br className="hidden md:block" />
+
+            is a person.
+            <br />
+
+            <em className="text-[#b9c4ad]">
+              Not just a condition.
+            </em>
+          </h2>
+
+          <p className="mx-auto mt-8 max-w-xl text-sm text-white/65">
+            Healthcare begins with listening, understanding
+            and respecting the person receiving it.
+          </p>
+        </TextReveal>
+
+        <div className="mt-20 grid gap-10 border-t border-white/20 pt-12 md:grid-cols-3">
+          {principles.map((principle) => {
+            const Icon = principle.icon;
+
+            return (
+              <TextReveal key={principle.title}>
+                <Icon
+                  size={33}
+                  strokeWidth={1.1}
+                  className="mb-6 text-[#b9c4ad]"
+                />
+
+                <h3 className="font-serif text-3xl">
+                  {principle.title}
+                </h3>
+
+                <p className="mt-4 text-sm text-white/60">
+                  {principle.description}
+                </p>
+              </TextReveal>
+            );
+          })}
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+========== FILE: src\sections\home\ClinicShowcase.tsx ==========
+
+"use client";
+
+import { useRef } from "react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+
+import Container from "@/components/ui/Container";
+import SectionHeading from "@/components/ui/SectionHeading";
+import Button from "@/components/ui/Button";
+
+import { facilities } from "@/data/facilities";
+
+export default function ClinicShowcase() {
+  const galleryRef = useRef<HTMLDivElement>(null);
+
+  function scrollGallery(direction: number) {
+    const gallery = galleryRef.current;
+
+    if (!gallery) return;
+
+    gallery.scrollBy({
+      left: gallery.clientWidth * 0.65 * direction,
+      behavior: window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches
+        ? "instant"
+        : "smooth",
+    });
+  }
+
+  return (
+    <section className="section-padding overflow-hidden bg-cream">
+      <Container>
+        <div className="flex flex-wrap items-end justify-between gap-8">
+          <SectionHeading
+            eyebrow="Our clinic"
+            title={
+              <>
+                A space designed
+                <br />
+
+                <em className="text-olive">
+                  around you.
+                </em>
+              </>
+            }
+            description="An environment that prioritises privacy, comfort and meaningful conversations."
+          />
+
+          <div className="flex items-center gap-3">
+            <button
+              type="button"
+              aria-label="Previous clinic image"
+              onClick={() => scrollGallery(-1)}
+              className="flex h-12 w-12 items-center justify-center rounded-full border border-olive/30 transition-colors hover:bg-olive hover:text-white"
+            >
+              <ArrowLeft size={20} strokeWidth={1.5} />
+            </button>
+
+            <button
+              type="button"
+              aria-label="Next clinic image"
+              onClick={() => scrollGallery(1)}
+              className="flex h-12 w-12 items-center justify-center rounded-full border border-olive/30 transition-colors hover:bg-olive hover:text-white"
+            >
+              <ArrowRight size={20} strokeWidth={1.5} />
+            </button>
+          </div>
+        </div>
+      </Container>
+
+      <div
+        ref={galleryRef}
+        className="horizontal-gallery mt-14 px-5 md:px-12"
+        tabIndex={0}
+        aria-label="Clinic image gallery"
+      >
+        {facilities.map((facility) => (
+          <figure
+            key={facility.id}
+            className="w-[85vw] md:w-[58vw] lg:w-[45vw]"
+          >
+            <div className="aspect-[16/10] overflow-hidden bg-olive/10">
+              <img
+                src={facility.image}
+                alt={facility.name}
+                loading="lazy"
+                className="image-cover"
+              />
+            </div>
+
+            <figcaption className="flex items-start justify-between gap-4 border-b border-olive/20 py-6">
+              <div>
+                <h3 className="font-serif text-3xl">
+                  {facility.name}
+                </h3>
+
+                <p className="mt-2 text-xs text-muted">
+                  {facility.description}
+                </p>
+              </div>
+
+              <span className="text-xs text-muted">
+                {facility.id}
+              </span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+
+      <Container className="mt-10">
+        <p className="mb-5 text-xs text-muted">
+          Illustrative clinic photography for this website template.
+        </p>
+
+        <Button href="/clinic">
+          Explore Our Clinic
+        </Button>
+      </Container>
+    </section>
+  );
+}
+
+========== FILE: src\sections\home\DoctorIntroduction.tsx ==========
+
+import Container from "@/components/ui/Container";
+import Button from "@/components/ui/Button";
+import TextReveal from "@/components/ui/TextReveal";
+import ImageReveal from "@/components/ui/ImageReveal";
+
+import { images } from "@/data/images";
+import { doctor } from "@/data/doctor";
+
+export default function DoctorIntroduction() {
+  return (
+    <section className="section-padding bg-ivory">
+      <Container>
+        <div className="grid items-center gap-14 lg:grid-cols-[0.95fr_1fr] lg:gap-24">
+          <ImageReveal className="relative aspect-[4/5] bg-cream">
+            <img
+              src={images.home.doctorPortrait}
+              alt="Illustrative doctor portrait"
+              loading="lazy"
+              className="image-cover"
+            />
+
+            <div className="absolute bottom-0 left-0 bg-ivory px-6 py-5 md:px-9 md:py-7">
+              <h3 className="font-serif text-3xl">
+                {doctor.name}
+              </h3>
+
+              <p className="mt-1 text-[11px] uppercase tracking-widest text-muted">
+                {doctor.designation}
+              </p>
+            </div>
+          </ImageReveal>
+
+          <TextReveal>
+            <span className="eyebrow mb-7 text-olive">
+              Meet your doctor
+            </span>
+
+            <h2 className="display-heading">
+              Expertise with
+              <br />
+
+              <em className="text-olive">
+                a human touch.
+              </em>
+            </h2>
+
+            <p className="mt-8 max-w-xl text-muted">
+              {doctor.description}
+            </p>
+
+            <p className="mt-5 max-w-xl text-muted">
+              From the first consultation to recovery,
+              our approach places understanding,
+              communication and individual patient needs
+              at the centre of care.
+            </p>
+
+            <div className="mt-9 grid grid-cols-2 gap-5 border-y border-black/10 py-7">
+              {doctor.expertise.map((item) => (
+                <div
+                  key={item}
+                  className="flex items-start gap-3 text-xs font-medium leading-relaxed"
+                >
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-olive" />
+
+                  {item}
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-9">
+              <Button href="/about">
+                Discover My Approach
+              </Button>
+            </div>
+          </TextReveal>
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+========== FILE: src\sections\home\FeaturedTreatments.tsx ==========
+
+import Container from "@/components/ui/Container";
+import SectionHeading from "@/components/ui/SectionHeading";
+import Button from "@/components/ui/Button";
+import TextReveal from "@/components/ui/TextReveal";
+import TreatmentCard from "@/components/medical/TreatmentCard";
+
+import { treatments } from "@/data/treatments";
+
+export default function FeaturedTreatments() {
+  const featured = treatments
+    .filter((treatment) => treatment.featured)
+    .slice(0, 3);
+
+  return (
+    <section className="section-padding bg-ivory">
+      <Container>
+        <TextReveal>
+          <div className="flex flex-wrap items-end justify-between gap-8">
+            <SectionHeading
+              eyebrow="Treatment & procedures"
+              title={
+                <>
+                  Advanced care.
+                  <br />
+                  <em className="text-olive">
+                    Individual approach.
+                  </em>
+                </>
+              }
+            />
+
+            <Button href="/treatments" variant="outline">
+              View All Treatments
+            </Button>
+          </div>
+        </TextReveal>
+
+        <div className="mt-14 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {featured.map((treatment) => (
+            <TextReveal key={treatment.id}>
+              <TreatmentCard treatment={treatment} />
+            </TextReveal>
+          ))}
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+========== FILE: src\sections\home\Hero.tsx ==========
+
+"use client";
+
+import { useRef } from "react";
+import { useGSAP } from "@/lib/gsap";
+import { animateHero } from "@/animations/hero.animation";
+import useReducedMotion from "@/hooks/useReducedMotion";
+
+import { images } from "@/data/images";
+
+import HeroContent from "./HeroContent";
+import HeroPortrait from "./HeroPortrait";
+import HeroCredentials from "./HeroCredentials";
+
+export default function Hero() {
+  const ref = useRef<HTMLElement>(null);
+  const reducedMotion = useReducedMotion();
+
+  useGSAP(
+    () => {
+      if (!ref.current || reducedMotion) return;
+
+      animateHero(ref.current);
+    },
+    {
+      scope: ref,
+      dependencies: [reducedMotion],
+      revertOnUpdate: true,
+    }
+  );
+
+  return (
+    <section
+      ref={ref}
+      className="relative isolate overflow-hidden bg-[#101817] text-white"
+    >
+      <div className="relative min-h-[1050px] overflow-hidden md:min-h-[max(760px,calc(100svh-88px))]">
+        <div
+          data-hero-background
+          className="absolute inset-0 -z-10"
+        >
+          <img
+            src={images.home.heroBackground}
+            alt=""
+            fetchPriority="high"
+            className="h-full w-full object-cover opacity-40"
+          />
+        </div>
+
+        <div className="absolute inset-0 bg-gradient-to-r from-[#101817] via-[#101817]/85 to-[#101817]/20" />
+
+        <div className="absolute inset-0 bg-gradient-to-t from-[#101817] via-transparent to-black/30" />
+
+        <HeroPortrait />
+
+        <div className="site-container relative z-20 flex min-h-[inherit] items-start pb-[440px] pt-[145px] md:items-center md:pb-20 md:pt-32">
+          <HeroContent />
+        </div>
+      </div>
+
+      <HeroCredentials />
+    </section>
+  );
+}
+
+========== FILE: src\sections\home\HeroContent.tsx ==========
+
+import Button from "@/components/ui/Button";
+
+export default function HeroContent() {
+  return (
+    <div className="relative z-20 max-w-[650px] ">
+      <div
+        data-hero-reveal
+        className="eyebrow mb-8 text-[18px]! text-white/80 "
+      >
+        GI & HPB Surgical Care
+      </div>
+
+      <h1 className="font-serif text-[clamp(76px,7vw,155px)] font-medium leading-[0.82] tracking-[-0.045em] text-ivory">
+        <span data-hero-reveal className="block">
+          Precision.
+        </span>
+
+        <span data-hero-reveal className="block">
+          Care.
+        </span>
+
+        <span
+          data-hero-reveal
+          className="block italic text-[#b9c4ad]"
+        >
+          Human.
+        </span>
+      </h1>
+
+      <p
+        data-hero-reveal
+        className="mt-8 max-w-[440px] text-sm leading-relaxed text-white/75 md:text-[20px]"
+      >
+        Advanced gastrointestinal, liver and pancreatic
+        surgical care with a thoughtful, personalised
+        approach to every patient.
+      </p>
+
+      <div
+        data-hero-reveal
+        className="mt-9 flex flex-wrap items-center gap-4"
+      >
+        <Button href="/appointment" variant="light">
+          Book a Consultation
+        </Button>
+
+        <Button href="/about" variant="outline">
+          Meet the Doctor
+        </Button>
+      </div>
+    </div>
+  );
+}
+
+========== FILE: src\sections\home\HeroCredentials.tsx ==========
+
+import { ArrowDown } from "lucide-react";
+
+export default function HeroCredentials() {
+  return (
+    <div className="relative z-30 border-t border-white/20">
+      <div className="site-container flex min-h-[88px] items-center justify-between gap-8 py-5">
+        <div className="flex flex-wrap gap-x-10 gap-y-2 text-[10px] font-medium uppercase tracking-[0.12em] text-white/65">
+          <span>Gastrointestinal Surgery</span>
+          <span>Liver & Pancreatic Care</span>
+
+          <span className="hidden lg:inline">
+            Personalised Treatment
+          </span>
+        </div>
+
+        <a
+          href="#specialties"
+          className="flex shrink-0 items-center gap-3 text-xs text-white/80"
+        >
+          <span className="hidden md:inline">
+            Scroll to explore
+          </span>
+
+          <span className="flex h-10 w-10 items-center justify-center rounded-full border border-white/30">
+            <ArrowDown size={17} strokeWidth={1.5} />
+          </span>
+        </a>
+      </div>
+    </div>
+  );
+}
+
+========== FILE: src\sections\home\HeroPortrait.tsx ==========
+
+import { images } from "@/data/images";
+import { doctor } from "@/data/doctor";
+
+export default function HeroPortrait() {
+  return (
+    <div
+      data-hero-portrait
+      className="pointer-events-none absolute bottom-0 right-0 z-10 h-[60%] w-full md:h-[94%] md:w-[58%]"
+    >
+      <img
+        src={images.home.doctorHero}
+        alt="Illustrative portrait of the doctor"
+        fetchPriority="high"
+        className="h-full w-full object-contain object-bottom"
+      />
+
+      <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#101817] to-transparent" />
+
+      <div className="absolute bottom-[12%] right-[8%] hidden text-right md:block">
+        <h2 className="font-serif text-3xl text-white">
+          {doctor.name}
+        </h2>
+
+        <p className="mt-1 text-[10px] uppercase tracking-[0.18em] text-white/65">
+          {doctor.designation}
+        </p>
+      </div>
+    </div>
+  );
+}
+
+========== FILE: src\sections\home\HomeCTA.tsx ==========
+
+import Container from "@/components/ui/Container";
+import Button from "@/components/ui/Button";
+import TextReveal from "@/components/ui/TextReveal";
+
+import { images } from "@/data/images";
+
+export default function HomeCTA() {
+  return (
+    <section className="relative isolate overflow-hidden bg-charcoal py-24 text-ivory md:py-36">
+      <img
+        src={images.about.consultation}
+        alt=""
+        loading="lazy"
+        className="absolute inset-0 -z-20 h-full w-full object-cover"
+      />
+
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#202b22]/95 via-[#202b22]/85 to-[#202b22]/50" />
+
+      <Container>
+        <TextReveal className="max-w-3xl">
+          <span className="eyebrow mb-7 text-white/70">
+            Your health matters
+          </span>
+
+          <h2 className="display-heading">
+            Every journey begins
+            <br />
+
+            <em className="text-[#c1cbb5]">
+              with a conversation.
+            </em>
+          </h2>
+
+          <p className="mt-7 max-w-lg text-sm text-white/75">
+            Discuss your concerns, understand your options
+            and take the next step towards informed care.
+          </p>
+
+          <div className="mt-10 flex flex-wrap gap-4">
+            <Button href="/appointment" variant="light">
+              Request a Consultation
+            </Button>
+
+            <Button href="/contact" variant="outline">
+              Contact Our Clinic
+            </Button>
+          </div>
+        </TextReveal>
+      </Container>
+    </section>
+  );
+}
+
+========== FILE: src\sections\home\HomePage.tsx ==========
+
+import Hero from "./Hero";
+import SpecialtiesStrip from "./SpecialtiesStrip";
+import DoctorIntroduction from "./DoctorIntroduction";
+import AnatomyExplorer from "./AnatomyExplorer";
+import FeaturedTreatments from "./FeaturedTreatments";
+import CarePhilosophy from "./CarePhilosophy";
+import PatientJourney from "./PatientJourney";
+import ClinicShowcase from "./ClinicShowcase";
+import PatientTestimonials from "./PatientTestimonials";
+import LatestArticles from "./LatestArticles";
+import HomeCTA from "./HomeCTA";
+
+export default function HomePage() {
+  return (
+    <>
+      <Hero />
+
+      <SpecialtiesStrip />
+
+      <DoctorIntroduction />
+
+      <AnatomyExplorer />
+
+      <FeaturedTreatments />
+
+      <CarePhilosophy />
+
+      <PatientJourney />
+
+      <ClinicShowcase />
+
+      <PatientTestimonials />
+
+      <LatestArticles />
+
+      <HomeCTA />
+    </>
+  );
+}
+
+========== FILE: src\sections\home\LatestArticles.tsx ==========
+
+import Container from "@/components/ui/Container";
+import SectionHeading from "@/components/ui/SectionHeading";
+import Button from "@/components/ui/Button";
+import ArticleCard from "@/components/medical/ArticleCard";
+import TextReveal from "@/components/ui/TextReveal";
+
+import { articles } from "@/data/articles";
+
+export default function LatestArticles() {
+  return (
+    <section className="section-padding bg-ivory">
+      <Container>
+        <TextReveal>
+          <div className="flex flex-wrap items-end justify-between gap-8">
+            <SectionHeading
+              eyebrow="Insights & resources"
+              title={
+                <>
+                  Knowledge is
+                  <br />
+
+                  <em className="text-olive">
+                    part of care.
+                  </em>
+                </>
+              }
+              description="Explore educational resources to help prepare for conversations about your health."
+            />
+
+            <Button href="/articles" variant="outline">
+              Explore All Articles
+            </Button>
+          </div>
+        </TextReveal>
+
+        <div className="mt-14 grid gap-10 md:grid-cols-2 lg:grid-cols-3">
+          {articles.slice(0, 3).map((article) => (
+            <TextReveal key={article.id}>
+              <ArticleCard article={article} />
+            </TextReveal>
+          ))}
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+========== FILE: src\sections\home\PatientJourney.tsx ==========
+
+"use client";
+
+import { useRef } from "react";
+
+import { useGSAP } from "@/lib/gsap";
+import { animateTimeline } from "@/animations/timeline.animation";
+import useReducedMotion from "@/hooks/useReducedMotion";
+
+import Container from "@/components/ui/Container";
+import SectionHeading from "@/components/ui/SectionHeading";
+import Button from "@/components/ui/Button";
+
+import { patientJourney } from "@/data/patient-journey";
+
+export default function PatientJourney() {
+  const ref = useRef<HTMLDivElement>(null);
+  const reducedMotion = useReducedMotion();
+
+  useGSAP(
+    () => {
+      if (!ref.current || reducedMotion) return;
+
+      animateTimeline(ref.current);
+    },
+    {
+      scope: ref,
+      dependencies: [reducedMotion],
+      revertOnUpdate: true,
+    }
+  );
+
+  return (
+    <section className="section-padding bg-ivory">
+      <Container>
+        <SectionHeading
+          eyebrow="Your patient journey"
+          align="center"
+          title={
+            <>
+              With you,
+              <br />
+              <em className="text-olive">
+                every step of the way.
+              </em>
+            </>
+          }
+          description="A structured approach to help you understand what to expect throughout your care."
+        />
+
+        <div
+          ref={ref}
+          className="relative mt-20 grid gap-10 md:grid-cols-2 lg:grid-cols-4"
+        >
+          <div className="absolute left-0 right-0 top-7 hidden h-px bg-olive/20 lg:block">
+            <div
+              data-journey-line
+              className="h-full w-full origin-left bg-olive"
+            />
+          </div>
+
+          {patientJourney.map((step) => (
+            <div
+              key={step.id}
+              data-journey-step
+              className="relative"
+            >
+              <div className="relative z-10 flex h-14 w-14 items-center justify-center rounded-full border border-olive bg-ivory font-serif text-2xl text-olive">
+                {step.id}
+              </div>
+
+              <h3 className="mt-8 font-serif text-3xl">
+                {step.title}
+              </h3>
+
+              <p className="mt-4 text-sm text-muted">
+                {step.description}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-14 text-center">
+          <Button href="/patient-journey" variant="outline">
+            Understand Your Journey
+          </Button>
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+========== FILE: src\sections\home\PatientTestimonials.tsx ==========
+
+"use client";
+
+import { useState } from "react";
+import { ArrowLeft, ArrowRight, Quote } from "lucide-react";
+
+import Container from "@/components/ui/Container";
+import { testimonials } from "@/data/testimonials";
+
+export default function PatientTestimonials() {
+  const [active, setActive] = useState(0);
+
+  if (testimonials.length === 0) return null;
+
+  const testimonial = testimonials[active];
+
+  function changeTestimonial(direction: number) {
+    setActive(
+      (previous) =>
+        (previous + direction + testimonials.length) %
+        testimonials.length
+    );
+  }
+
+  return (
+    <section className="section-padding bg-ivory">
+      <Container>
+        <div className="mx-auto max-w-4xl text-center">
+          <span className="eyebrow text-olive">
+            Patient experiences
+          </span>
+
+          <Quote
+            size={48}
+            strokeWidth={1}
+            className="mx-auto mb-8 mt-12 text-olive-light"
+          />
+
+          <blockquote
+            aria-live="polite"
+            className="font-serif text-[clamp(36px,5vw,65px)] leading-tight"
+          >
+            “{testimonial.quote}”
+          </blockquote>
+
+          <p className="mt-8 font-medium">
+            {testimonial.name}
+          </p>
+
+          {testimonial.treatment && (
+            <p className="mt-2 text-xs text-muted">
+              {testimonial.treatment}
+            </p>
+          )}
+
+          <div className="mt-10 flex justify-center gap-4">
+            <button
+              type="button"
+              aria-label="Previous testimonial"
+              onClick={() => changeTestimonial(-1)}
+              className="rounded-full border border-olive/30 p-4"
+            >
+              <ArrowLeft size={18} />
+            </button>
+
+            <button
+              type="button"
+              aria-label="Next testimonial"
+              onClick={() => changeTestimonial(1)}
+              className="rounded-full border border-olive/30 p-4"
+            >
+              <ArrowRight size={18} />
+            </button>
+          </div>
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+========== FILE: src\sections\home\SpecialtiesStrip.tsx ==========
+
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import { specialties } from "@/data/specialties";
+
+export default function SpecialtiesStrip() {
+  return (
+    <section
+      id="specialties"
+      className="border-b border-black/10 bg-ivory"
+    >
+      <div className="site-container grid grid-cols-2 lg:grid-cols-4">
+        {specialties.map((specialty, index) => (
+          <Link
+            key={specialty.id}
+            href={`/specialties/${specialty.slug}`}
+            className={`group flex items-center justify-between gap-4 border-black/10 px-3 py-7 transition-colors hover:bg-cream md:px-6 md:py-9 ${
+              index % 2 === 0 ? "border-r" : ""
+            } ${index < 2 ? "border-b lg:border-b-0" : ""} ${
+              index === 1 ? "lg:border-r" : ""
+            }`}
+          >
+            <div>
+              <span className="text-[10px] tracking-widest text-muted">
+                {specialty.id}
+              </span>
+
+              <h3 className="mt-2 font-serif text-2xl md:text-3xl">
+                {specialty.shortName}
+              </h3>
+            </div>
+
+            <ArrowUpRight
+              size={19}
+              strokeWidth={1.3}
+              className="shrink-0 text-olive transition-transform group-hover:-translate-y-1 group-hover:translate-x-1"
+            />
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+========== FILE: src\sections\patient-journey\DiagnosisAndPlanning.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\patient-journey\FirstConsultation.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\patient-journey\JourneyHero.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\patient-journey\JourneyTimeline.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\patient-journey\RecoveryAndFollowup.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\patient-journey\TreatmentProcess.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\patient-resources\Downloads.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\patient-resources\InsuranceInformation.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\patient-resources\PreparationGuides.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\patient-resources\ResourcesGrid.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\patient-resources\ResourcesHero.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\research\Conferences.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\research\Publications.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\research\ResearchHero.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\research\ResearchInterests.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\specialties\ConditionsTreated.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\specialties\SpecialtiesGrid.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\specialties\SpecialtiesHero.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\specialties\SpecialtyFAQ.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\specialties\SpecialtyOverview.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\treatments\ProcedureDetails.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\treatments\RecoveryInformation.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\treatments\TreatmentCategories.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\treatments\TreatmentFAQ.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\treatments\TreatmentJourney.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\treatments\TreatmentOverview.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\treatments\TreatmentsGrid.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\sections\treatments\TreatmentsHero.tsx ==========
+
+[EMPTY FILE]
+
+========== FILE: src\types\appointment.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\types\article.ts ==========
+
+export interface Article {
+  id: string;
+  slug: string;
+  title: string;
+  category: string;
+  description: string;
+  image: string;
+  readTime: string;
+}
+
+========== FILE: src\types\doctor.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\types\research.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\types\resource.ts ==========
+
+[EMPTY FILE]
+
+========== FILE: src\types\specialty.ts ==========
+
+export interface Specialty {
+  id: string;
+  slug: string;
+  name: string;
+  shortName: string;
+  description: string;
+  image: string;
+  anatomy: string;
+  conditions: string[];
+}
+
+========== FILE: src\types\treatment.ts ==========
+
+export interface Treatment {
+  id: string;
+  slug: string;
+  name: string;
+  category: string;
+  description: string;
+  image: string;
+  featured: boolean;
+}
+
+========== FILE: package.json ==========
+
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "clsx": "^2.1.1",
+    "embla-carousel-react": "^8.6.0",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.32",
+    "lucide-react": "^1.94.0",
+    "motion": "^15.0.3",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5"
+  }
+}
+
+
+========== FILE: next.config.ts ==========
+
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  output: "export",
+
+  trailingSlash: true,
+
+  images: {
+    unoptimized: true,
+  },
+};
+
+export default nextConfig;
+
+========== FILE: tsconfig.json ==========
+
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "forceConsistentCasingInFileNames": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
+
+========== FILE: postcss.config.mjs ==========
+
+const config = {
+  plugins: {
+    "@tailwindcss/postcss": {},
+  },
+};
+
+export default config;
+
+========== FILE: eslint.config.mjs ==========
+
+import { defineConfig, globalIgnores } from "eslint/config";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTs from "eslint-config-next/typescript";
+
+const eslintConfig = defineConfig([
+  ...nextVitals,
+  ...nextTs,
+  // Override default ignores of eslint-config-next.
+  globalIgnores([
+    // Default ignores of eslint-config-next:
+    ".next/**",
+    "out/**",
+    "build/**",
+    "next-env.d.ts",
+  ]),
+]);
+
+export default eslintConfig;
+

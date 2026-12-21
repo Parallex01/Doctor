@@ -1,0 +1,10 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import Container from "@/components/ui/Container";
+import { images } from "@/data/images";
+
+export const metadata: Metadata = { title: "Research and Publications", description: "A considered approach to evidence, technique and continuing surgical education." };
+const interests = ["Minimally invasive approaches", "Liver and pancreatic surgery", "Patient-centred recovery", "Clinical education"];
+
+export default function ResearchPage() { return <section className="bg-ivory pb-24 pt-36 md:pt-44"><Container><div className="grid items-end gap-12 lg:grid-cols-[0.9fr_1.1fr]"><div><span className="eyebrow text-olive">Research & education</span><h1 className="mt-8 font-serif text-[clamp(58px,7vw,112px)] leading-[0.92]">Good care keeps learning.</h1><p className="mt-8 max-w-lg text-muted">Clinical work is strengthened by careful review, shared learning and an honest attention to what helps patients recover well.</p></div><img src={images.research.laboratory} alt="Clinician reviewing an abdominal scan" className="aspect-[16/10] w-full object-cover" /></div><div className="mt-24 grid gap-12 border-t border-olive/20 pt-12 lg:grid-cols-[0.6fr_1.4fr]"><div><span className="eyebrow text-olive">Areas of interest</span></div><div className="grid gap-x-10 gap-y-6 sm:grid-cols-2">{interests.map((item, index) => <div key={item} className="border-b border-olive/20 pb-6"><span className="text-xs text-muted">0{index + 1}</span><h2 className="mt-4 font-serif text-3xl">{item}</h2></div>)}</div></div><div className="mt-20 flex flex-wrap items-center justify-between gap-6 bg-cream p-8 md:p-12"><div><span className="eyebrow text-olive">Research overview</span><h2 className="mt-5 font-serif text-4xl">A practical interest in better decisions.</h2></div><Link href="/research/research-overview" className="inline-flex items-center gap-3 text-sm font-semibold text-olive">Read the overview <ArrowUpRight size={16} /></Link></div></Container></section>; }

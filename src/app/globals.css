@@ -1,0 +1,410 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  --background: #f6f3ec;
+  --foreground: #252a25;
+
+  --ivory: #f6f3ec;
+  --cream: #ebe7dd;
+  --white: #ffffff;
+
+  --olive: #424b37;
+  --olive-light: #788269;
+  --olive-dark: #293328;
+
+  --charcoal: #151b1c;
+  --muted: #6d7168;
+  --border: #d9d8ce;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Montserrat", Arial, sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ivory: var(--ivory);
+  --color-cream: var(--cream);
+  --color-olive: var(--olive);
+  --color-olive-light: var(--olive-light);
+  --color-olive-dark: var(--olive-dark);
+  --color-charcoal: var(--charcoal);
+  --color-muted: var(--muted);
+  --font-serif: var(--font-display);
+  --font-sans: var(--font-body);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+p {
+  line-height: 1.85;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+@layer base {
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  outline: 2px solid var(--olive-light);
+  outline-offset: 5px;
+}
+
+::selection {
+  background: var(--olive);
+  color: white;
+}
+
+.site-container {
+  width: min(100% - 100px, 1440px);
+  margin-inline: auto;
+}
+
+.section-padding {
+  padding-block: 120px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+}
+
+.display-heading {
+  font-family: var(--font-display);
+  font-size: clamp(44px, 5.5vw, 88px);
+  line-height: 0.98;
+  font-weight: 500;
+}
+
+.display-heading em {
+  font-weight: 400;
+}
+
+.image-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.horizontal-gallery {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.horizontal-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.horizontal-gallery > * {
+  scroll-snap-align: start;
+  flex-shrink: 0;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+@media (max-width: 1024px) {
+  .site-container {
+    width: calc(100% - 64px);
+  }
+
+  .section-padding {
+    padding-block: 90px;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-container {
+    width: calc(100% - 40px);
+  }
+
+  .section-padding {
+    padding-block: 64px;
+  }
+
+  .display-heading {
+    font-size: clamp(42px, 11vw, 60px);
+  }
+
+  body {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/* Premium Navbar Typography */
+
+.navbar-brand-name {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+.navbar-designation {
+  font-family: var(--font-montserrat), sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+}
+
+.navbar-link {
+  font-family: var(--font-montserrat), sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  transition: color 0.3s ease;
+}
+
+.navbar-link:hover {
+  color: #b9c4ad;
+}
+
+/* Premium Appointment Button */
+
+.navbar-appointment {
+  font-family: var(--font-montserrat), sans-serif;
+  font-weight: 500;
+
+  background: transparent !important;
+  color: #f5f2eb !important;
+
+  border: 1px solid #b9c4ad80;
+  border-radius: 0;
+
+  padding: 15px 24px;
+  letter-spacing: -0.02em;
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.navbar-appointment:hover {
+  background: #b9c4ad !important;
+  color: #151c1b !important;
+  border-color: #b9c4ad;
+}
+
+.navbar-appointment svg {
+  transition: transform 0.3s ease;
+}
+
+.navbar-appointment:hover svg {
+  transform: translate(2px, -2px);
+}
+
+/* Light Navbar State */
+
+.navbar-appointment-light {
+  color: #41482f !important;
+  border-color: #41482f;
+}
+
+.navbar-appointment-light:hover {
+  background: #41482f !important;
+  color: #f5f2eb !important;
+}
+
+/* ==========================================
+   PATIENT RESOURCE PRINT STYLES
+========================================== */
+
+@media print {
+  @page {
+    size: A4;
+    margin: 18mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  body:has(.resource-print-content) header,
+  body:has(.resource-print-content) footer,
+  body:has(.resource-print-content) .print-hidden,
+  body:has(.resource-print-content) .resource-print-image {
+    display: none !important;
+  }
+
+  .resource-print-content,
+  .resource-print-content section,
+  .resource-print-content article,
+  .resource-print-content div {
+    background: transparent !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    clip-path: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .resource-print-content {
+    padding: 0 !important;
+    margin: 0 0 24px !important;
+  }
+
+  .resource-print-content .section-padding {
+    padding: 20px 0 !important;
+  }
+
+  .resource-print-content .site-container {
+    width: 100% !important;
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  .resource-print-content .grid {
+    display: block !important;
+  }
+
+  .resource-print-content h1 {
+    font-size: 30pt !important;
+    line-height: 1.15 !important;
+    color: #000000 !important;
+  }
+
+  .resource-print-content h2 {
+    font-size: 20pt !important;
+    line-height: 1.2 !important;
+    color: #000000 !important;
+    break-after: avoid;
+  }
+
+  .resource-print-content h3 {
+    font-size: 16pt !important;
+    color: #000000 !important;
+    break-after: avoid;
+  }
+
+  .resource-print-content p,
+  .resource-print-content li,
+  .resource-print-content span,
+  .resource-print-content label {
+    color: #000000 !important;
+    font-size: 11pt !important;
+    line-height: 1.6 !important;
+  }
+
+  .resource-print-content p {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .resource-print-content li,
+  .resource-print-content label {
+    break-inside: avoid;
+  }
+
+  .resource-print-content button {
+    display: none !important;
+  }
+
+  .resource-print-content [role="progressbar"] {
+    display: none !important;
+  }
+
+  .resource-print-content label > span:first-of-type {
+    border: 1px solid #333333 !important;
+  }
+}
